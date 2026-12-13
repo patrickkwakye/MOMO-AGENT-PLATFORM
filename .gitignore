@@ -1,0 +1,42 @@
+﻿# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Node.js
+node_modules/
+dist/
+coverage/
+.npm/
+
+# Android
+.gradle/
+**/build/
+local.properties
+*.jks
+*.keystore
+
+# IDE
+.idea/
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Logs
+*.log
+logs/
+
+# Database backups
+*.sql.gz
+*.dump
+
+# Operating system
+Thumbs.db
+.DS_Store
+
+# Temporary files
+tmp/
+temp/
